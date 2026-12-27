@@ -19,9 +19,9 @@ public class ConnectionFactory {
     private HikariDataSource createDataSource() {
         HikariConfig config = new HikariConfig();
         config.setJdbcUrl("jdbc:mysql://localhost:3306/byte_bank");
-        config.setUsername("root");
-        config.setPassword("root");
-        config.setMaximumPoolSize(10);
+        config.setUsername("");
+        config.setPassword("");
+        config.setMaximumPoolSize(3);
 
         return new HikariDataSource(config);
     }
